@@ -1,0 +1,2 @@
+model,macro_f1,macro_f1_ci_low,macro_f1_ci_high,accuracy,participant_f1_std,participant_f1_min,train_seconds,predict_seconds
+Random Forest,0.918,0.8433,0.9711,0.9223,0.0771,0.7677,1.453,0.0107
