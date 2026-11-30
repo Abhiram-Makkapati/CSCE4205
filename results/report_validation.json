@@ -1,0 +1,182 @@
+{
+  "split": "validation",
+  "split_seed": 4205,
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "cpu_count": 10,
+    "python": "3.14.3"
+  },
+  "random_forest_seed_check": {
+    "seeds": [
+      4205,
+      1,
+      2,
+      3,
+      4
+    ],
+    "macro_f1": [
+      0.9179972936491912,
+      0.9092309274618965,
+      0.9141345359334992,
+      0.9050914407430127,
+      0.9119147997521969
+    ],
+    "mean": 0.9116737995079595,
+    "std": 0.004367950406582028
+  },
+  "models": {
+    "Random Forest": {
+      "samples": 1943,
+      "macro_f1": 0.9179972936491912,
+      "accuracy": 0.9222851260936696,
+      "confusion_matrix": [
+        [
+          292,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          260,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          58,
+          180,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          304,
+          52,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          31,
+          369,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          387
+        ]
+      ],
+      "per_participant": [
+        {
+          "participant": 17,
+          "samples": 368,
+          "accuracy": 0.9646739130434783,
+          "macro_f1": 0.960773261338106
+        },
+        {
+          "participant": 21,
+          "samples": 408,
+          "accuracy": 0.9313725490196079,
+          "macro_f1": 0.9340348372422409
+        },
+        {
+          "participant": 25,
+          "samples": 409,
+          "accuracy": 0.8141809290953546,
+          "macro_f1": 0.7677431819334289
+        },
+        {
+          "participant": 27,
+          "samples": 376,
+          "accuracy": 0.9867021276595744,
+          "macro_f1": 0.9875630343072593
+        },
+        {
+          "participant": 28,
+          "samples": 382,
+          "accuracy": 0.9240837696335078,
+          "macro_f1": 0.9328751945958881
+        }
+      ],
+      "participant_f1_mean": 0.9165979018833846,
+      "participant_f1_std": 0.07708986577628618,
+      "participant_f1_min": 0.7677431819334289,
+      "predict_seconds": 0.01073158299550414,
+      "train_seconds": 1.4526177500374615,
+      "parameters": {
+        "bootstrap": "True",
+        "ccp_alpha": "0.0",
+        "class_weight": "None",
+        "criterion": "gini",
+        "max_depth": "None",
+        "max_features": "log2",
+        "max_leaf_nodes": "None",
+        "max_samples": "None",
+        "min_impurity_decrease": "0.0",
+        "min_samples_leaf": "1",
+        "min_samples_split": "2",
+        "min_weight_fraction_leaf": "0.0",
+        "monotonic_cst": "None",
+        "n_estimators": "100",
+        "n_jobs": "1",
+        "oob_score": "False",
+        "random_state": "4205",
+        "verbose": "0",
+        "warm_start": "False"
+      },
+      "macro_f1_ci95": [
+        0.8432523363194385,
+        0.9710669402692941
+      ]
+    }
+  },
+  "model_differences": [],
+  "sensor_groups": [
+    {
+      "group": "Angle",
+      "features": 7,
+      "importance_share": 0.039381158859259996,
+      "importance_per_feature": 0.005625879837037142,
+      "f1_drop_mean": 0.0009155396205972721,
+      "f1_drop_std": 0.001131961538571466
+    },
+    {
+      "group": "Body acceleration",
+      "features": 290,
+      "importance_share": 0.48423361129642617,
+      "importance_per_feature": 0.0016697710734359522,
+      "f1_drop_mean": 0.5358979557311432,
+      "f1_drop_std": 0.0073049463116069005
+    },
+    {
+      "group": "Gravity acceleration",
+      "features": 53,
+      "importance_share": 0.27196009383200204,
+      "importance_per_feature": 0.005131322525132114,
+      "f1_drop_mean": 0.27671232579335103,
+      "f1_drop_std": 0.008825315742894333
+    },
+    {
+      "group": "Gyroscope",
+      "features": 211,
+      "importance_share": 0.20442513601231188,
+      "importance_per_feature": 0.0009688395071673549,
+      "f1_drop_mean": 0.09538050524422284,
+      "f1_drop_std": 0.0030248792626219913
+    }
+  ]
+}
