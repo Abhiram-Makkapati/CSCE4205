@@ -108,6 +108,23 @@ All team members will contribute to coding, testing, documentation, the final re
 - Git
 - GitHub
 
+## Random Forest and Model Comparison (Asish Kunta)
+
+Selected settings: 100 trees, no depth limit, `max_features="log2"`, minimum leaf size 1 (seed 4205). Settings were chosen using validation macro-F1.
+
+| Measure | Validation | Test |
+|---|---:|---:|
+| Macro-F1 | 0.918 | 0.920 |
+| 95% interval (participant bootstrap) | 0.843 to 0.971 | 0.887 to 0.948 |
+| Accuracy | 0.922 | 0.923 |
+| Lowest participant macro-F1 | 0.768 | 0.797 |
+| Training time (seconds) | 1.45 | 1.46 |
+| Prediction time, model only (seconds) | 0.011 | 0.016 |
+
+Timing was measured on a 10-core Apple M4 Mac, with the forest using one core.
+
+Run `python -m src.compare` for validation results, or add `--test` for test results. See [docs/random_forest.md](docs/random_forest.md) for details.
+
 ## Project Status
 
 This project is currently under development. Setup instructions, required libraries, random seeds, dataset split details, hardware information and experimental results will be added as we complete the implementation.
