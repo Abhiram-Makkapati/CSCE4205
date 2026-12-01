@@ -1,0 +1,4 @@
+model,within_dynamic,within_static,between_groups,total_errors
+Random Forest,132,95,0,227
+KNN,160,151,0,311
+RBF-SVM,80,87,0,167

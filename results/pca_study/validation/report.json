@@ -1,0 +1,430 @@
+{
+  "split": "validation",
+  "seed": 4205,
+  "hypothesis": "PCA may reduce prediction time while retaining similar macro-F1; too few components may discard discriminative information.",
+  "svm_parameters": {
+    "kernel": "rbf",
+    "C": 100.0,
+    "gamma": 0.001
+  },
+  "train_participants": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    14,
+    15,
+    16,
+    19,
+    22,
+    23,
+    26,
+    29,
+    30
+  ],
+  "validation_participants": [
+    17,
+    21,
+    25,
+    27,
+    28
+  ],
+  "evaluation_participants": [
+    17,
+    21,
+    25,
+    27,
+    28
+  ],
+  "train_samples": 5409,
+  "evaluation_samples": 1943,
+  "train_repeats": 3,
+  "prediction_repeats": 7,
+  "hardware": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 10,
+    "python": "3.10.11",
+    "numpy": "1.26.4",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.1",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/Users/snehithreddy/Desktop/CSCE4205-review/.venv/lib/python3.10/site-packages/numpy/.dylibs/libopenblas64_.0.dylib",
+        "version": "0.3.23.dev",
+        "threading_layer": "pthreads",
+        "architecture": "armv8"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libomp",
+        "filepath": "/Users/snehithreddy/Desktop/CSCE4205-review/.venv/lib/python3.10/site-packages/sklearn/.dylibs/libomp.dylib",
+        "version": null
+      }
+    ]
+  },
+  "results": [
+    {
+      "dimension": 561,
+      "macro_f1": 0.9306843040379279,
+      "accuracy": 0.930519814719506,
+      "ci_low": 0.8827139192168731,
+      "ci_high": 0.9714781080340747,
+      "variance_retained": 1.0,
+      "train_pipeline_seconds": 0.26832595793530345,
+      "train_svm_seconds": 0.258201792021282,
+      "predict_pipeline_seconds": 0.31838349997997284,
+      "predict_svm_seconds": 0.31799316708929837,
+      "support_vectors": 1200,
+      "participant_f1_min": 0.846279683250107,
+      "participant_f1_std": 0.04943289149117493,
+      "f1_change_vs_baseline": 0.0,
+      "pipeline_speedup": 1.0,
+      "svm_speedup": 1.0,
+      "paired_f1_ci_low": 0.0,
+      "paired_f1_ci_high": 0.0
+    },
+    {
+      "dimension": 200,
+      "macro_f1": 0.9283565444271328,
+      "accuracy": 0.9279464745239321,
+      "ci_low": 0.8812636205350772,
+      "ci_high": 0.97008952528752,
+      "variance_retained": 0.9939440896538682,
+      "train_pipeline_seconds": 0.2035141249652952,
+      "train_svm_seconds": 0.11023524997290224,
+      "predict_pipeline_seconds": 0.13938804192002863,
+      "predict_svm_seconds": 0.12888020800892264,
+      "support_vectors": 1173,
+      "participant_f1_min": 0.846279683250107,
+      "participant_f1_std": 0.04929511656173759,
+      "f1_change_vs_baseline": -0.0023277596107951215,
+      "pipeline_speedup": 2.2841521811651506,
+      "svm_speedup": 2.4673545457599126,
+      "paired_f1_ci_low": -0.004308455172764347,
+      "paired_f1_ci_high": -0.00046103713101763866
+    },
+    {
+      "dimension": 100,
+      "macro_f1": 0.9116505990580398,
+      "accuracy": 0.9099330931549151,
+      "ci_low": 0.8658036172076565,
+      "ci_high": 0.9646101510205347,
+      "variance_retained": 0.9505862908359246,
+      "train_pipeline_seconds": 0.1505819580052048,
+      "train_svm_seconds": 0.07025108300149441,
+      "predict_pipeline_seconds": 0.11527470906730741,
+      "predict_svm_seconds": 0.10701087501365691,
+      "support_vectors": 1062,
+      "participant_f1_min": 0.8377981391700894,
+      "participant_f1_std": 0.05564570978786256,
+      "f1_change_vs_baseline": -0.0190337049798881,
+      "pipeline_speedup": 2.761954487294111,
+      "svm_speedup": 2.9715967377027384,
+      "paired_f1_ci_low": -0.03464041770067239,
+      "paired_f1_ci_high": -0.0018461614804219373
+    },
+    {
+      "dimension": 50,
+      "macro_f1": 0.8907789483032125,
+      "accuracy": 0.8878023674729799,
+      "ci_low": 0.8337236251044563,
+      "ci_high": 0.9491343872413065,
+      "variance_retained": 0.8780986706079981,
+      "train_pipeline_seconds": 0.1321332500083372,
+      "train_svm_seconds": 0.05678500002250075,
+      "predict_pipeline_seconds": 0.09103183401748538,
+      "predict_svm_seconds": 0.08661925001069903,
+      "support_vectors": 1039,
+      "participant_f1_min": 0.7944751051313886,
+      "participant_f1_std": 0.06323910175409611,
+      "f1_change_vs_baseline": -0.03990535573471543,
+      "pipeline_speedup": 3.4974962705773653,
+      "svm_speedup": 3.6711604758759804,
+      "paired_f1_ci_low": -0.05158850215079158,
+      "paired_f1_ci_high": -0.020403876550969757
+    },
+    {
+      "dimension": 20,
+      "macro_f1": 0.8711810418672203,
+      "accuracy": 0.8667009778692744,
+      "ci_low": 0.8207321854199837,
+      "ci_high": 0.931835485091903,
+      "variance_retained": 0.7759600708227984,
+      "train_pipeline_seconds": 0.12063112494070083,
+      "train_svm_seconds": 0.04818212508689612,
+      "predict_pipeline_seconds": 0.05354341701604426,
+      "predict_svm_seconds": 0.05030804197303951,
+      "support_vectors": 1124,
+      "participant_f1_min": 0.8003604950111635,
+      "participant_f1_std": 0.06271212541622449,
+      "f1_change_vs_baseline": -0.05950326217070756,
+      "pipeline_speedup": 5.94626786490988,
+      "svm_speedup": 6.32092116126709,
+      "paired_f1_ci_low": -0.0823306219298926,
+      "paired_f1_ci_high": -0.02997144112875394
+    }
+  ],
+  "confusion_matrices": {
+    "561": [
+      [
+        298,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        262,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        32,
+        201,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        279,
+        77,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        386,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        3,
+        382
+      ]
+    ],
+    "200": [
+      [
+        298,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        262,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        32,
+        201,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        274,
+        82,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        386,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        3,
+        382
+      ]
+    ],
+    "100": [
+      [
+        297,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        262,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        34,
+        198,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        258,
+        98,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        387,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        21,
+        0,
+        366
+      ]
+    ],
+    "50": [
+      [
+        296,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        261,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        44,
+        192,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        240,
+        116,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        24,
+        376,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        28,
+        0,
+        360
+      ]
+    ],
+    "20": [
+      [
+        289,
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        258,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        38,
+        196,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        214,
+        142,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        23,
+        377,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        35,
+        3,
+        350
+      ]
+    ]
+  }
+}

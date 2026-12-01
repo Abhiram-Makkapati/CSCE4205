@@ -1,0 +1,133 @@
+{
+  "split": "test",
+  "split_seed": 4205,
+  "hardware": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "cpu_count": 10,
+    "python": "3.14.8"
+  },
+  "search_size": 54,
+  "knn": {
+    "samples": 2947,
+    "macro_f1": 0.889875523120423,
+    "accuracy": 0.8944689514760774,
+    "confusion_matrix": [
+      [
+        488,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        34,
+        436,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        41,
+        76,
+        303,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        367,
+        123,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        521,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        8,
+        521
+      ]
+    ],
+    "per_participant": [
+      {
+        "participant": 2,
+        "samples": 302,
+        "accuracy": 0.9403973509933775,
+        "macro_f1": 0.9383268473696819
+      },
+      {
+        "participant": 4,
+        "samples": 317,
+        "accuracy": 0.9211356466876972,
+        "macro_f1": 0.9175469377755207
+      },
+      {
+        "participant": 9,
+        "samples": 288,
+        "accuracy": 0.9131944444444444,
+        "macro_f1": 0.911113301167998
+      },
+      {
+        "participant": 10,
+        "samples": 294,
+        "accuracy": 0.8605442176870748,
+        "macro_f1": 0.8647775333640064
+      },
+      {
+        "participant": 12,
+        "samples": 320,
+        "accuracy": 0.875,
+        "macro_f1": 0.86990617400708
+      },
+      {
+        "participant": 13,
+        "samples": 327,
+        "accuracy": 0.9113149847094801,
+        "macro_f1": 0.9026796189484695
+      },
+      {
+        "participant": 18,
+        "samples": 364,
+        "accuracy": 0.8269230769230769,
+        "macro_f1": 0.7618292603106487
+      },
+      {
+        "participant": 20,
+        "samples": 354,
+        "accuracy": 0.8813559322033898,
+        "macro_f1": 0.8629685466718168
+      },
+      {
+        "participant": 24,
+        "samples": 381,
+        "accuracy": 0.926509186351706,
+        "macro_f1": 0.9266401569138781
+      }
+    ],
+    "participant_f1_mean": 0.8839764862810111,
+    "participant_f1_std": 0.05045921506980185,
+    "participant_f1_min": 0.7618292603106487,
+    "predict_seconds": 0.755396832999395,
+    "train_seconds": 0.0006418329994630767,
+    "parameters": {
+      "metric": "manhattan",
+      "weights": "distance",
+      "n_neighbors": 9
+    },
+    "predict_seconds_one_thread": 3.86351220799952
+  }
+}
