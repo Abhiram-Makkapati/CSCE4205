@@ -1,0 +1,740 @@
+{
+  "split": "test",
+  "models": {
+    "Random Forest": {
+      "parameters": {
+        "bootstrap": "True",
+        "ccp_alpha": "0.0",
+        "class_weight": "None",
+        "criterion": "gini",
+        "max_depth": "None",
+        "max_features": "log2",
+        "max_leaf_nodes": "None",
+        "max_samples": "None",
+        "min_impurity_decrease": "0.0",
+        "min_samples_leaf": "1",
+        "min_samples_split": "2",
+        "min_weight_fraction_leaf": "0.0",
+        "monotonic_cst": "None",
+        "n_estimators": "100",
+        "n_jobs": "1",
+        "oob_score": "False",
+        "random_state": "4205",
+        "verbose": "0",
+        "warm_start": "False"
+      },
+      "macro_f1": 0.9197900263453912,
+      "accuracy": 0.9229725144214456,
+      "confusion_matrix": [
+        [
+          470,
+          21,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          452,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          28,
+          59,
+          333,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          407,
+          83,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          521,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          537
+        ]
+      ],
+      "per_class": [
+        {
+          "activity": "Walking",
+          "precision": 0.9161793372319688,
+          "recall": 0.9475806451612904,
+          "f1": 0.931615460852329,
+          "support": 496
+        },
+        {
+          "activity": "Walking Upstairs",
+          "precision": 0.849624060150376,
+          "recall": 0.9596602972399151,
+          "f1": 0.901296111665005,
+          "support": 471
+        },
+        {
+          "activity": "Walking Downstairs",
+          "precision": 0.9736842105263158,
+          "recall": 0.7928571428571428,
+          "f1": 0.8740157480314961,
+          "support": 420
+        },
+        {
+          "activity": "Sitting",
+          "precision": 0.9736842105263158,
+          "recall": 0.8289205702647657,
+          "f1": 0.8954895489548955,
+          "support": 491
+        },
+        {
+          "activity": "Standing",
+          "precision": 0.8625827814569537,
+          "recall": 0.9793233082706767,
+          "f1": 0.9172535211267606,
+          "support": 532
+        },
+        {
+          "activity": "Laying",
+          "precision": 0.9981412639405205,
+          "recall": 1.0,
+          "f1": 0.9990697674418605,
+          "support": 537
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Sitting",
+          "predicted": "Standing",
+          "count": 83,
+          "share_of_true_class": 0.1690427698574338
+        },
+        {
+          "true": "Walking Downstairs",
+          "predicted": "Walking Upstairs",
+          "count": 59,
+          "share_of_true_class": 0.14047619047619048
+        },
+        {
+          "true": "Walking Downstairs",
+          "predicted": "Walking",
+          "count": 28,
+          "share_of_true_class": 0.06666666666666667
+        },
+        {
+          "true": "Walking",
+          "predicted": "Walking Upstairs",
+          "count": 21,
+          "share_of_true_class": 0.04233870967741935
+        },
+        {
+          "true": "Walking Upstairs",
+          "predicted": "Walking",
+          "count": 15,
+          "share_of_true_class": 0.03184713375796178
+        }
+      ],
+      "error_groups": {
+        "within_dynamic": 132,
+        "within_static": 95,
+        "between_groups": 0,
+        "total_errors": 227
+      }
+    },
+    "KNN": {
+      "parameters": {
+        "algorithm": "auto",
+        "leaf_size": "30",
+        "metric": "manhattan",
+        "metric_params": "None",
+        "n_jobs": "1",
+        "n_neighbors": "9",
+        "p": "2",
+        "weights": "distance"
+      },
+      "macro_f1": 0.889875523120423,
+      "accuracy": 0.8944689514760774,
+      "confusion_matrix": [
+        [
+          488,
+          7,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          34,
+          436,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          41,
+          76,
+          303,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          367,
+          123,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          521,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          8,
+          521
+        ]
+      ],
+      "per_class": [
+        {
+          "activity": "Walking",
+          "precision": 0.866785079928952,
+          "recall": 0.9838709677419355,
+          "f1": 0.9216241737488197,
+          "support": 496
+        },
+        {
+          "activity": "Walking Upstairs",
+          "precision": 0.8400770712909441,
+          "recall": 0.9256900212314225,
+          "f1": 0.8808080808080808,
+          "support": 471
+        },
+        {
+          "activity": "Walking Downstairs",
+          "precision": 0.9934426229508196,
+          "recall": 0.7214285714285714,
+          "f1": 0.8358620689655173,
+          "support": 420
+        },
+        {
+          "activity": "Sitting",
+          "precision": 0.9507772020725389,
+          "recall": 0.7474541751527495,
+          "f1": 0.8369441277080958,
+          "support": 491
+        },
+        {
+          "activity": "Standing",
+          "precision": 0.799079754601227,
+          "recall": 0.9793233082706767,
+          "f1": 0.8800675675675675,
+          "support": 532
+        },
+        {
+          "activity": "Laying",
+          "precision": 0.9980842911877394,
+          "recall": 0.9702048417132216,
+          "f1": 0.983947119924457,
+          "support": 537
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Sitting",
+          "predicted": "Standing",
+          "count": 123,
+          "share_of_true_class": 0.2505091649694501
+        },
+        {
+          "true": "Walking Downstairs",
+          "predicted": "Walking Upstairs",
+          "count": 76,
+          "share_of_true_class": 0.18095238095238095
+        },
+        {
+          "true": "Walking Downstairs",
+          "predicted": "Walking",
+          "count": 41,
+          "share_of_true_class": 0.09761904761904762
+        },
+        {
+          "true": "Walking Upstairs",
+          "predicted": "Walking",
+          "count": 34,
+          "share_of_true_class": 0.07218683651804671
+        },
+        {
+          "true": "Standing",
+          "predicted": "Sitting",
+          "count": 11,
+          "share_of_true_class": 0.020676691729323307
+        }
+      ],
+      "error_groups": {
+        "within_dynamic": 160,
+        "within_static": 151,
+        "between_groups": 0,
+        "total_errors": 311
+      }
+    },
+    "RBF-SVM": {
+      "parameters": {
+        "C": "100.0",
+        "break_ties": "False",
+        "cache_size": "512",
+        "class_weight": "None",
+        "coef0": "0.0",
+        "decision_function_shape": "ovr",
+        "degree": "3",
+        "gamma": "0.001",
+        "kernel": "rbf",
+        "max_iter": "-1",
+        "probability": "deprecated",
+        "random_state": "None",
+        "shrinking": "True",
+        "tol": "0.001",
+        "verbose": "False"
+      },
+      "macro_f1": 0.9417747114613787,
+      "accuracy": 0.9433322022395657,
+      "confusion_matrix": [
+        [
+          488,
+          5,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          454,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          45,
+          365,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          413,
+          77,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          523,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          537
+        ]
+      ],
+      "per_class": [
+        {
+          "activity": "Walking",
+          "precision": 0.9494163424124513,
+          "recall": 0.9838709677419355,
+          "f1": 0.9663366336633663,
+          "support": 496
+        },
+        {
+          "activity": "Walking Upstairs",
+          "precision": 0.9007936507936508,
+          "recall": 0.9639065817409767,
+          "f1": 0.9312820512820513,
+          "support": 471
+        },
+        {
+          "activity": "Walking Downstairs",
+          "precision": 0.989159891598916,
+          "recall": 0.8690476190476191,
+          "f1": 0.9252217997465145,
+          "support": 420
+        },
+        {
+          "activity": "Sitting",
+          "precision": 0.9786729857819905,
+          "recall": 0.8411405295315683,
+          "f1": 0.904709748083242,
+          "support": 491
+        },
+        {
+          "activity": "Standing",
+          "precision": 0.8716666666666667,
+          "recall": 0.9830827067669173,
+          "f1": 0.9240282685512368,
+          "support": 532
+        },
+        {
+          "activity": "Laying",
+          "precision": 0.9981412639405205,
+          "recall": 1.0,
+          "f1": 0.9990697674418605,
+          "support": 537
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Sitting",
+          "predicted": "Standing",
+          "count": 77,
+          "share_of_true_class": 0.15682281059063136
+        },
+        {
+          "true": "Walking Downstairs",
+          "predicted": "Walking Upstairs",
+          "count": 45,
+          "share_of_true_class": 0.10714285714285714
+        },
+        {
+          "true": "Walking Upstairs",
+          "predicted": "Walking",
+          "count": 16,
+          "share_of_true_class": 0.03397027600849257
+        },
+        {
+          "true": "Walking Downstairs",
+          "predicted": "Walking",
+          "count": 10,
+          "share_of_true_class": 0.023809523809523808
+        },
+        {
+          "true": "Standing",
+          "predicted": "Sitting",
+          "count": 9,
+          "share_of_true_class": 0.016917293233082706
+        }
+      ],
+      "error_groups": {
+        "within_dynamic": 80,
+        "within_static": 87,
+        "between_groups": 0,
+        "total_errors": 167
+      }
+    }
+  },
+  "shared_errors": [
+    {
+      "activity": "Walking",
+      "samples": 496,
+      "wrong_for_0_models": 465,
+      "wrong_for_1_models": 21,
+      "wrong_for_2_models": 9,
+      "wrong_for_3_models": 1
+    },
+    {
+      "activity": "Walking Upstairs",
+      "samples": 471,
+      "wrong_for_0_models": 415,
+      "wrong_for_1_models": 45,
+      "wrong_for_2_models": 7,
+      "wrong_for_3_models": 4
+    },
+    {
+      "activity": "Walking Downstairs",
+      "samples": 420,
+      "wrong_for_0_models": 283,
+      "wrong_for_1_models": 48,
+      "wrong_for_2_models": 56,
+      "wrong_for_3_models": 33
+    },
+    {
+      "activity": "Sitting",
+      "samples": 491,
+      "wrong_for_0_models": 315,
+      "wrong_for_1_models": 91,
+      "wrong_for_2_models": 60,
+      "wrong_for_3_models": 25
+    },
+    {
+      "activity": "Standing",
+      "samples": 532,
+      "wrong_for_0_models": 503,
+      "wrong_for_1_models": 27,
+      "wrong_for_2_models": 2,
+      "wrong_for_3_models": 0
+    },
+    {
+      "activity": "Laying",
+      "samples": 537,
+      "wrong_for_0_models": 521,
+      "wrong_for_1_models": 16,
+      "wrong_for_2_models": 0,
+      "wrong_for_3_models": 0
+    }
+  ],
+  "participants": [
+    {
+      "participant": 18,
+      "samples": 364,
+      "Random Forest macro_f1": 0.7968997025518765,
+      "Random Forest accuracy": 0.8516483516483516,
+      "Random Forest worst confusion": "Walking Downstairs -> Walking Upstairs (45)",
+      "KNN macro_f1": 0.7618292603106487,
+      "KNN accuracy": 0.8269230769230769,
+      "KNN worst confusion": "Walking Downstairs -> Walking Upstairs (39)",
+      "RBF-SVM macro_f1": 0.9301710373833277,
+      "RBF-SVM accuracy": 0.9368131868131868,
+      "RBF-SVM worst confusion": "Walking Downstairs -> Walking Upstairs (19)",
+      "mean macro_f1": 0.8296333334152842,
+      "nearest_centroid_error": 0.25824175824175827
+    },
+    {
+      "participant": 20,
+      "samples": 354,
+      "Random Forest macro_f1": 0.8614249142530283,
+      "Random Forest accuracy": 0.8700564971751412,
+      "Random Forest worst confusion": "Walking -> Walking Upstairs (20)",
+      "KNN macro_f1": 0.8629685466718168,
+      "KNN accuracy": 0.8813559322033898,
+      "KNN worst confusion": "Walking Downstairs -> Walking Upstairs (23)",
+      "RBF-SVM macro_f1": 0.8552152057926558,
+      "RBF-SVM accuracy": 0.8757062146892656,
+      "RBF-SVM worst confusion": "Walking Downstairs -> Walking Upstairs (25)",
+      "mean macro_f1": 0.8598695555725002,
+      "nearest_centroid_error": 0.1864406779661017
+    },
+    {
+      "participant": 10,
+      "samples": 294,
+      "Random Forest macro_f1": 0.9322801797521749,
+      "Random Forest accuracy": 0.935374149659864,
+      "Random Forest worst confusion": "Sitting -> Standing (7)",
+      "KNN macro_f1": 0.8647775333640064,
+      "KNN accuracy": 0.8605442176870748,
+      "KNN worst confusion": "Sitting -> Standing (12)",
+      "RBF-SVM macro_f1": 0.8970273572994941,
+      "RBF-SVM accuracy": 0.8979591836734694,
+      "RBF-SVM worst confusion": "Sitting -> Standing (20)",
+      "mean macro_f1": 0.8980283568052251,
+      "nearest_centroid_error": 0.1564625850340136
+    },
+    {
+      "participant": 9,
+      "samples": 288,
+      "Random Forest macro_f1": 0.9053469691804095,
+      "Random Forest accuracy": 0.90625,
+      "Random Forest worst confusion": "Sitting -> Standing (16)",
+      "KNN macro_f1": 0.911113301167998,
+      "KNN accuracy": 0.9131944444444444,
+      "KNN worst confusion": "Sitting -> Standing (16)",
+      "RBF-SVM macro_f1": 0.9197816740623962,
+      "RBF-SVM accuracy": 0.9201388888888888,
+      "RBF-SVM worst confusion": "Sitting -> Standing (11)",
+      "mean macro_f1": 0.9120806481369345,
+      "nearest_centroid_error": 0.21180555555555555
+    },
+    {
+      "participant": 12,
+      "samples": 320,
+      "Random Forest macro_f1": 0.9397005967090327,
+      "Random Forest accuracy": 0.940625,
+      "Random Forest worst confusion": "Sitting -> Standing (12)",
+      "KNN macro_f1": 0.86990617400708,
+      "KNN accuracy": 0.875,
+      "KNN worst confusion": "Sitting -> Standing (18)",
+      "RBF-SVM macro_f1": 0.9433455555536948,
+      "RBF-SVM accuracy": 0.94375,
+      "RBF-SVM worst confusion": "Sitting -> Standing (15)",
+      "mean macro_f1": 0.9176507754232692,
+      "nearest_centroid_error": 0.15
+    },
+    {
+      "participant": 13,
+      "samples": 327,
+      "Random Forest macro_f1": 0.9341959253841896,
+      "Random Forest accuracy": 0.9388379204892966,
+      "Random Forest worst confusion": "Walking Downstairs -> Walking (11)",
+      "KNN macro_f1": 0.9026796189484695,
+      "KNN accuracy": 0.9113149847094801,
+      "KNN worst confusion": "Walking Downstairs -> Walking (18)",
+      "RBF-SVM macro_f1": 0.9601163212653961,
+      "RBF-SVM accuracy": 0.963302752293578,
+      "RBF-SVM worst confusion": "Walking Downstairs -> Walking (9)",
+      "mean macro_f1": 0.9323306218660184,
+      "nearest_centroid_error": 0.08868501529051988
+    },
+    {
+      "participant": 4,
+      "samples": 317,
+      "Random Forest macro_f1": 0.9326750284235165,
+      "Random Forest accuracy": 0.9369085173501577,
+      "Random Forest worst confusion": "Walking Downstairs -> Walking (9)",
+      "KNN macro_f1": 0.9175469377755207,
+      "KNN accuracy": 0.9211356466876972,
+      "KNN worst confusion": "Sitting -> Standing (14)",
+      "RBF-SVM macro_f1": 0.9778915924108073,
+      "RBF-SVM accuracy": 0.9779179810725552,
+      "RBF-SVM worst confusion": "Sitting -> Standing (6)",
+      "mean macro_f1": 0.9427045195366147,
+      "nearest_centroid_error": 0.2334384858044164
+    },
+    {
+      "participant": 2,
+      "samples": 302,
+      "Random Forest macro_f1": 0.9351447976463293,
+      "Random Forest accuracy": 0.9370860927152318,
+      "Random Forest worst confusion": "Sitting -> Standing (11)",
+      "KNN macro_f1": 0.9383268473696819,
+      "KNN accuracy": 0.9403973509933775,
+      "KNN worst confusion": "Sitting -> Standing (14)",
+      "RBF-SVM macro_f1": 0.9796001631986945,
+      "RBF-SVM accuracy": 0.9801324503311258,
+      "RBF-SVM worst confusion": "Sitting -> Standing (6)",
+      "mean macro_f1": 0.9510239360715685,
+      "nearest_centroid_error": 0.09933774834437085
+    },
+    {
+      "participant": 24,
+      "samples": 381,
+      "Random Forest macro_f1": 0.9912873981501432,
+      "Random Forest accuracy": 0.9921259842519685,
+      "Random Forest worst confusion": "Walking Downstairs -> Walking (2)",
+      "KNN macro_f1": 0.9266401569138781,
+      "KNN accuracy": 0.926509186351706,
+      "KNN worst confusion": "Sitting -> Standing (16)",
+      "RBF-SVM macro_f1": 0.9894351386951922,
+      "RBF-SVM accuracy": 0.989501312335958,
+      "RBF-SVM worst confusion": "Walking Upstairs -> Walking (2)",
+      "mean macro_f1": 0.9691208979197379,
+      "nearest_centroid_error": 0.2073490813648294
+    }
+  ],
+  "class_separation": [
+    {
+      "pair": "Sitting / Standing",
+      "same_group": true,
+      "centroid_distance": 4.253246308143924,
+      "separation": 0.3379343165067467
+    },
+    {
+      "pair": "Walking / Walking Downstairs",
+      "same_group": true,
+      "centroid_distance": 11.728447809898544,
+      "separation": 0.5988256228314193
+    },
+    {
+      "pair": "Sitting / Laying",
+      "same_group": true,
+      "centroid_distance": 8.135765562898008,
+      "separation": 0.6052102895524485
+    },
+    {
+      "pair": "Walking / Walking Upstairs",
+      "same_group": true,
+      "centroid_distance": 10.699436008229501,
+      "separation": 0.6225096317239908
+    },
+    {
+      "pair": "Standing / Laying",
+      "same_group": true,
+      "centroid_distance": 10.345091172110976,
+      "separation": 0.8035992300328213
+    },
+    {
+      "pair": "Walking Upstairs / Walking Downstairs",
+      "same_group": true,
+      "centroid_distance": 15.861009459261084,
+      "separation": 0.8239463054867311
+    },
+    {
+      "pair": "Walking Upstairs / Sitting",
+      "same_group": false,
+      "centroid_distance": 28.192654344932542,
+      "separation": 1.8790511732919888
+    },
+    {
+      "pair": "Walking Upstairs / Standing",
+      "same_group": false,
+      "centroid_distance": 27.897064845674073,
+      "separation": 1.9327010346840718
+    },
+    {
+      "pair": "Walking Upstairs / Laying",
+      "same_group": false,
+      "centroid_distance": 29.661139706326548,
+      "separation": 1.93976544145417
+    },
+    {
+      "pair": "Walking / Sitting",
+      "same_group": false,
+      "centroid_distance": 30.174274484859875,
+      "separation": 1.967114197519355
+    },
+    {
+      "pair": "Walking / Laying",
+      "same_group": false,
+      "centroid_distance": 31.303797413166805,
+      "separation": 2.003213304115782
+    },
+    {
+      "pair": "Walking / Standing",
+      "same_group": false,
+      "centroid_distance": 29.894468268255736,
+      "separation": 2.0240084066462103
+    },
+    {
+      "pair": "Walking Downstairs / Sitting",
+      "same_group": false,
+      "centroid_distance": 38.010300296037286,
+      "separation": 2.1842702858437044
+    },
+    {
+      "pair": "Walking Downstairs / Laying",
+      "same_group": false,
+      "centroid_distance": 38.80572634641011,
+      "separation": 2.1937449012322427
+    },
+    {
+      "pair": "Walking Downstairs / Standing",
+      "same_group": false,
+      "centroid_distance": 37.81981741242845,
+      "separation": 2.246846127980767
+    }
+  ]
+}

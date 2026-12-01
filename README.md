@@ -125,6 +125,46 @@ Timing was measured on a 10-core Apple M4 Mac, with the forest using one core.
 
 Run `python -m src.compare` for validation results, or add `--test` for test results. See [docs/random_forest.md](docs/random_forest.md) for details.
 
+## K-Nearest Neighbors (Achintya Yalamati)
+
+Selected settings: Manhattan distance, distance-weighted vote, k = 9. Chosen from 54 combinations (3 metrics × 2 weightings × 9 odd values of k) using validation macro-F1.
+
+| Measure | Validation | Test |
+|---|---:|---:|
+| Macro-F1 | 0.863 | 0.890 |
+| 95% interval (participant bootstrap) | 0.782 to 0.931 | 0.858 to 0.915 |
+| Accuracy | 0.863 | 0.895 |
+| Lowest participant macro-F1 | 0.719 | 0.762 |
+| Training time (seconds) | 0.001 | 0.001 |
+| Prediction time, all cores (seconds) | 0.49 | 0.75 |
+| Prediction time, one thread (seconds) | 2.55 | 3.86 |
+
+scikit-learn computes KNN distances on every core even with `n_jobs=1`, so the one-thread time is the fair comparison with the single-core Random Forest. Timing was measured on a 10-core Apple M4 Mac.
+
+Run `python -m src.knn` for the search and validation results, or add `--test` for test results. See [docs/knn.md](docs/knn.md) for details.
+
+## Model Comparison (test set)
+
+| Model | Macro-F1 | Accuracy | Lowest participant macro-F1 | Training (s) | Prediction (s) |
+|---|---:|---:|---:|---:|---:|
+| RBF-SVM | 0.942 | 0.943 | 0.855 | 0.289 | 0.542 |
+| Random Forest | 0.920 | 0.923 | 0.797 | 1.458 | 0.016 |
+| KNN | 0.890 | 0.895 | 0.762 | 0.001 | 0.748 |
+
+Produced by `python -m src.compare --test`. Full results are in `results/comparison_test.csv` and `results/report_test.json`.
+
+## Error Analysis (Achintya Yalamati)
+
+Main findings for all three models:
+
+- Almost every error stays inside its group. Only 3 of 1,257 errors confused a moving activity (walking, upstairs, downstairs) with a still one (sitting, standing, laying).
+- The two largest confusions are the same for every model: sitting predicted as standing, and walking downstairs predicted as walking upstairs.
+- Sitting and standing are the least separated pair of activities in the feature space. Some windows are misclassified by all three models, which points to overlap in the data rather than one model's weakness.
+- Most downstairs errors come from a single participant in each split (25 in validation, 18 in test). Performance for one participant ranges from 0.76 to 0.99 macro-F1.
+- The RBF-SVM handles unusual participants best. KNN has the lowest score on the hardest participant in each split.
+
+Run `python -m src.error_analysis` (add `--test` for the test set). See [docs/error_analysis.md](docs/error_analysis.md) for details.
+
 ## Project Status
 
 This project is currently under development. Setup instructions, required libraries, random seeds, dataset split details, hardware information and experimental results will be added as we complete the implementation.

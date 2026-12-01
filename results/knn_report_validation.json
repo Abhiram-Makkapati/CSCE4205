@@ -1,0 +1,109 @@
+{
+  "split": "validation",
+  "split_seed": 4205,
+  "hardware": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "cpu_count": 10,
+    "python": "3.14.8"
+  },
+  "search_size": 54,
+  "knn": {
+    "samples": 1943,
+    "macro_f1": 0.8631202869020126,
+    "accuracy": 0.863098301595471,
+    "confusion_matrix": [
+      [
+        290,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        259,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        58,
+        171,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        224,
+        130,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        389,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        31,
+        344
+      ]
+    ],
+    "per_participant": [
+      {
+        "participant": 17,
+        "samples": 368,
+        "accuracy": 0.8885869565217391,
+        "macro_f1": 0.88483340956603
+      },
+      {
+        "participant": 21,
+        "samples": 408,
+        "accuracy": 0.8700980392156863,
+        "macro_f1": 0.8843314540354638
+      },
+      {
+        "participant": 25,
+        "samples": 409,
+        "accuracy": 0.7799511002444988,
+        "macro_f1": 0.7190939896600114
+      },
+      {
+        "participant": 27,
+        "samples": 376,
+        "accuracy": 0.9787234042553191,
+        "macro_f1": 0.9792836371021405
+      },
+      {
+        "participant": 28,
+        "samples": 382,
+        "accuracy": 0.806282722513089,
+        "macro_f1": 0.8314363313689275
+      }
+    ],
+    "participant_f1_mean": 0.8597957643465147,
+    "participant_f1_std": 0.08497938846691844,
+    "participant_f1_min": 0.7190939896600114,
+    "predict_seconds": 0.5040431249999529,
+    "train_seconds": 0.0006305000006250339,
+    "parameters": {
+      "metric": "manhattan",
+      "weights": "distance",
+      "n_neighbors": 9
+    },
+    "predict_seconds_one_thread": 2.5512518329996965
+  }
+}

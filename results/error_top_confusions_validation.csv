@@ -1,0 +1,16 @@
+model,true,predicted,count,share_of_true_class
+Random Forest,Walking Downstairs,Walking Upstairs,58,0.24267782426778242
+Random Forest,Sitting,Standing,52,0.14606741573033707
+Random Forest,Standing,Sitting,31,0.0775
+Random Forest,Walking,Walking Upstairs,6,0.020134228187919462
+Random Forest,Walking Upstairs,Walking Downstairs,1,0.003816793893129771
+KNN,Sitting,Standing,130,0.3651685393258427
+KNN,Walking Downstairs,Walking Upstairs,58,0.24267782426778242
+KNN,Laying,Standing,31,0.07989690721649484
+KNN,Laying,Sitting,13,0.03350515463917526
+KNN,Standing,Sitting,11,0.0275
+RBF-SVM,Sitting,Standing,77,0.21629213483146068
+RBF-SVM,Walking Downstairs,Walking Upstairs,32,0.13389121338912133
+RBF-SVM,Standing,Sitting,14,0.035
+RBF-SVM,Walking Downstairs,Walking,6,0.02510460251046025
+RBF-SVM,Laying,Standing,3,0.007731958762886598

@@ -1,0 +1,7 @@
+activity,samples,wrong_for_0_models,wrong_for_1_models,wrong_for_2_models,wrong_for_3_models
+Walking,496,465,21,9,1
+Walking Upstairs,471,415,45,7,4
+Walking Downstairs,420,283,48,56,33
+Sitting,491,315,91,60,25
+Standing,532,503,27,2,0
+Laying,537,521,16,0,0
